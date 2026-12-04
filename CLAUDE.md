@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A Jekyll-based academic personal website for Yao Fu (符 尧), built on the [al-folio](https://github.com/alshedivat/al-folio) theme. Hosted at `https://future-xy.github.io` via GitHub Pages. Pushing to `master` auto-deploys via GitHub Actions to the `gh-pages` branch.
+A Jekyll-based academic personal website for Yao Fu (符 尧), built on the [al-folio](https://github.com/alshedivat/al-folio) theme. Hosted at `https://yaofu.site` via GitHub Pages. Use this domain for public links to the site. Pushing to `master` auto-deploys via GitHub Actions to the `gh-pages` branch.
 
 ## Local development
 

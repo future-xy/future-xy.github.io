@@ -1,10 +1,10 @@
 {
   "basics": {
     "name": "Yao Fu",
-    "label": "Deep Learning Engineer at NVIDIA",
+    "label": "Senior Deep Learning Engineer at NVIDIA",
     "image": "",
     "email": "yaof@nvidia.com",
-    "url": "https://future-xy.github.io",
+    "url": "https://yaofu.site",
     "summary": "AI systems researcher focused on generative AI infrastructure, LLM inference, and distributed systems. Ph.D. in Computer Science from the University of Edinburgh, with research experience at NVIDIA, Genmo AI, Microsoft Research Asia, and Tencent, and work published at OSDI, NeurIPS, and JMLR. MLCommons Rising Star, 2024.",
     "location": {
       "city": "Edinburgh",
@@ -19,6 +19,18 @@
       }
     ]
   },
+  "work": [
+    {
+      "name": "NVIDIA",
+      "position": "Senior Deep Learning Engineer",
+      "url": "https://www.nvidia.com/",
+      "startDate": "2026-01",
+      "highlights": [
+        "Co-design model architectures and serving systems for efficient LLM inference, with a focus on long-context decoding and sparse attention.",
+        "Co-developed SPIN, which makes the learned indexer sparse and improved output throughput by up to 13.9% in vLLM benchmarks. <a href=\"https://arxiv.org/abs/2610.09025\">Paper</a> · <a href=\"https://research.nvidia.com/labs/nemotron/spin/\">Blog</a>"
+      ]
+    }
+  ],
   "education": [
     {
       "institution": "The University of Edinburgh",
@@ -69,6 +81,12 @@
       "publisher": "NeurIPS 2025 Datasets and Benchmarks Track",
       "releaseDate": "2025",
       "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/74bd547997917a20331d6df5e6049d6a-Abstract-Datasets_and_Benchmarks_Track.html"
+    },
+    {
+      "name": "SPIN: Shadow Predictive Indexer for Sparse Attention",
+      "publisher": "arXiv",
+      "releaseDate": "2026",
+      "url": "https://arxiv.org/abs/2610.09025"
     }
   ],
   "projects": [
